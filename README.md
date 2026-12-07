@@ -41,7 +41,15 @@ A long-lived token can do whatever your Home Assistant user can do. Consider a s
 administrator rights. Flingport sends the token only to the address you entered. Plain `http` is allowed only for home network
 addresses, and people on that network could read the token; `https` avoids that.
 
-Flingport on Android, Windows and Linux keeps the token in its own settings file. On a Mac it is in the Keychain.
+Where Flingport keeps the token:
+
+- **Windows**: a file encrypted for your Windows account.
+- **Android**: a file encrypted with a key in Android Keystore. On the rare phone whose Keystore can't make a key, only the
+  app's private folder protects it.
+- **macOS**: the Keychain.
+- **Linux**: a file only your user can read. It is not encrypted.
+
+The token is not part of Flingport's key export. On a new device, paste it again or make another one.
 
 ### ecobee
 

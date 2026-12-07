@@ -69,7 +69,7 @@ Module.register("MMM-FlingportClimate", {
 		try {
 			this.take(await this.api.get());
 		} catch (e) {
-			this.failure = FlingportClimate.codeOf(e) || "access";
+			this.failure = FlingportClimate.codeOf(e) || (/permission/i.test(String((e && e.message) || e)) ? "access" : "unreachable");
 			this.draw();
 		}
 	},
