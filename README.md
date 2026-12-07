@@ -2,7 +2,7 @@
 
 [По-русски](README.ru.md)
 
-A widget for [Flingport](https://github.com/orfixe/fling) that shows the room temperature and humidity and changes the
+A widget for [Flingport](https://github.com/orfixe/flingport) that shows the room temperature and humidity and changes the
 thermostat's target.
 
 **It has not been tried with a real thermostat.** It was tested with a simulated Home Assistant and made-up readings. If you
